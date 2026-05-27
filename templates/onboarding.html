@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>HUMETRA Onboarding</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="page-container">
+
+<h1 class="main-heading">
+
+What are you interested in?
+
+</h1>
+
+<p class="subtitle-center">
+
+Choose your innovation sector and personalize your feed 🚀
+
+</p>
+
+<form action="/save-interest"
+method="POST">
+
+<div class="interest-grid">
+
+<label class="interest-card">
+
+<input type="radio"
+name="interest"
+value="AI & ML"
+hidden>
+
+<div class="emoji">
+🧠
+</div>
+
+<h2>
+AI & ML
+</h2>
+
+<p>
+Machine learning and intelligent systems
+</p>
+
+</label>
+
+<label class="interest-card">
+
+<input type="radio"
+name="interest"
+value="Electronics"
+hidden>
+
+<div class="emoji">
+⚡
+</div>
+
+<h2>
+Electronics
+</h2>
+
+<p>
+Circuits, hardware and embedded systems
+</p>
+
+</label>
+
+<label class="interest-card">
+
+<input type="radio"
+name="interest"
+value="Robotics"
+hidden>
+
+<div class="emoji">
+🤖
+</div>
+
+<h2>
+Robotics
+</h2>
+
+<p>
+Autonomous machines and robotics innovation
+</p>
+
+</label>
+
+<label class="interest-card">
+
+<input type="radio"
+name="interest"
+value="Mechanical"
+hidden>
+
+<div class="emoji">
+⚙️
+</div>
+
+<h2>
+Mechanical
+</h2>
+
+<p>
+Design systems and engineering mechanics
+</p>
+
+</label>
+
+<label class="interest-card">
+
+<input type="radio"
+name="interest"
+value="Civil"
+hidden>
+
+<div class="emoji">
+🏢
+</div>
+
+<h2>
+Civil
+</h2>
+
+<p>
+Infrastructure and sustainable structures
+</p>
+
+</label>
+
+<label class="interest-card">
+
+<input type="radio"
+name="interest"
+value="Chemicals"
+hidden>
+
+<div class="emoji">
+🧪
+</div>
+
+<h2>
+Chemicals
+</h2>
+
+<p>
+Innovation in chemical technologies
+</p>
+
+</label>
+
+<label class="interest-card">
+
+<input type="radio"
+name="interest"
+value="Instrumentation"
+hidden>
+
+<div class="emoji">
+📈
+</div>
+
+<h2>
+Instrumentation
+</h2>
+
+<p>
+Automation and smart instrumentation
+</p>
+
+</label>
+
+<label class="interest-card">
+
+<input type="radio"
+name="interest"
+value="Other"
+hidden>
+
+<div class="emoji">
+🌌
+</div>
+
+<h2>
+Other
+</h2>
+
+<p>
+Explore more futuristic domains
+</p>
+
+</label>
+
+</div>
+
+<button class="continue-btn"
+type="submit">
+
+Continue →
+
+</button>
+
+</form>
+
+<div class="links">
+
+<a href="/about">
+
+About HUMETRA
+
+</a>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

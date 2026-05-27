@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>HUMETRA Signup</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="center-box">
+
+<h1 class="logo">
+HUMETRA
+</h1>
+
+<p class="subtitle">
+Create Your Developer Account
+</p>
+
+<form action="/create-account"
+method="POST">
+
+<input type="email"
+name="email"
+placeholder="Email"
+required>
+
+<input type="password"
+name="password"
+placeholder="Password"
+required>
+
+<button type="submit">
+
+Create Account
+
+</button>
+
+</form>
+
+<div class="links">
+
+<a href="/">
+Already have account?
+</a>
+
+|
+
+<a href="/about">
+About HUMETRA
+</a>
+
+</div>
+
+<div class="footer-brand">
+
+VOQAA™
+
+</div>
+
+</div>
+
+</body>
+
+</html>

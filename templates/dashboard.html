@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>HUMETRA Dashboard</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<h1 class="logo">
+HUMETRA
+</h1>
+
+<p class="sidebar-sub">
+VOQAA™ Ecosystem
+</p>
+
+<a href="/dashboard">
+🏠 Dashboard
+</a>
+
+<a href="/about">
+ℹ️ About Us
+</a>
+
+<a href="#">
+💬 Messages
+</a>
+
+<a href="#">
+👥 Network
+</a>
+
+<a href="#">
+⚙️ Settings
+</a>
+
+<a href="/logout">
+🚪 Logout
+</a>
+
+</div>
+
+<!-- MAIN -->
+
+<div class="main-feed">
+
+<div class="top-section">
+
+<div>
+
+<h1 class="feed-title">
+
+{{ interest }} Innovation Feed 🚀
+
+</h1>
+
+<p class="feed-sub">
+
+Welcome to your personalized HUMETRA ecosystem.
+
+</p>
+
+</div>
+
+<div class="profile-circle">
+
+{{ email[0]|upper }}
+
+</div>
+
+</div>
+
+<!-- CREATE POST -->
+
+<div class="create-post-box">
+
+<form action="/create-post"
+method="POST">
+
+<textarea
+name="content"
+placeholder="Share your project, idea or innovation..."></textarea>
+
+<button type="submit">
+
+Create Post
+
+</button>
+
+</form>
+
+</div>
+
+<!-- POSTS -->
+
+{% for post in posts %}
+
+<div class="post-card">
+
+<div class="post-top">
+
+<div class="avatar">
+
+{{ post.user_email[0]|upper }}
+
+</div>
+
+<div>
+
+<h3>
+
+{{ post.user_email }}
+
+</h3>
+
+<p class="sector">
+
+{{ post.interest }}
+
+</p>
+
+</div>
+
+</div>
+
+<div class="post-content">
+
+{{ post.content }}
+
+</div>
+
+<div class="post-actions">
+
+<button>
+❤️ Like
+</button>
+
+<button>
+💬 Comment
+</button>
+
+<button>
+🔗 Connect
+</button>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</div>
+
+</body>
+
+</html>
